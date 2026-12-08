@@ -9,6 +9,7 @@
 # I need to adjust my perspective of the keys for key remapping.
 # Left side = Right Side
 # QWERTY_LAYOUT_KEY = dvorak_translate(QWERTY_LAYOUT_KEY)
+# NOTE: I have swapped ctrl and alt keys in the hyperland, 
 [remap]
 KEY_CAPSLOCK-KEY_H = ["KEY_LEFTALT", "KEY_H"]         # Scroll Half Down
 KEY_CAPSLOCK-KEY_Y = ["KEY_LEFTALT", "KEY_F"]         # Scroll Half Up
@@ -28,6 +29,8 @@ KEY_CAPSLOCK-KEY_K = ["KEY_DOWN"]           # Trigger arrow Down
 KEY_CAPSLOCK-KEY_L = ["KEY_UP"]             # Trigger arrow Up
 KEY_CAPSLOCK-KEY_APOSTROPHE = ["KEY_RIGHT"] # Trigger arrow Right
 KEY_CAPSLOCK-KEY_BACKSLASH = ["KEY_LEFT"]   # Trigger arrow Left
+
+KEY_KATAKANAHIRAGANA = ["KEY_RIGHTALT"] # Trigger right Ctrl 
 
 #Layout Dependent remaps
 KEY_CAPSLOCK-KEY_N = ["KEY_LEFTCTRL", "KEY_Y"] # Trigger move one word left
