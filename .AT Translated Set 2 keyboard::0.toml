@@ -1,11 +1,8 @@
 [remap]
-KEY_CAPSLOCK-KEY_N = ["KEY_LEFTCTRL", "KEY_LEFT"] # Trigger move one word left
-KEY_CAPSLOCK-KEY_M = ["KEY_LEFTCTRL", "KEY_RIGHT"] # Trigger mave one word right
-KEY_CAPSLOCK-KEY_ENTER = [
-  "KEY_LEFTCTRL",
-  "KEY_BACKSPACE",
-] # Delete previous word
-KEY_CAPSLOCK-KEY_BACKSPACE = ["KEY_LEFTCTRL", "KEY_DELETE"] # Delete next word
+KEY_CAPSLOCK-KEY_N = ["KEY_LEFTALT", "KEY_LEFT"]           # Trigger move one word left
+KEY_CAPSLOCK-KEY_M = ["KEY_LEFTALT", "KEY_RIGHT"]          # Trigger mave one word right
+KEY_CAPSLOCK-KEY_ENTER = ["KEY_LEFTALT", "KEY_BACKSPACE"]  # Delete previous word
+KEY_CAPSLOCK-KEY_BACKSPACE = ["KEY_LEFTALT", "KEY_DELETE"] # Delete next word
 
 [commands]
 KEY_CAPSLOCK-KEY_LEFTSHIFT-KEY_ENTER = [
